@@ -26,7 +26,8 @@ python/
     ├── ordenaryborrar/         ← depósito Elche / pendientes de clasificar
     ├── ev1/    UT1–UT3   (fundamentos, control, strings)
     ├── ev2/    UT4–UT5   (colecciones + datos, POO/IO)
-    └── ev3/    UT6–UT9   (POO avanzada, persistencia, web, PF)
+    ├── ev3/    UT6–UT9   (POO avanzada, persistencia, web, PF)
+    └── ev4/    banco de simulacros (paridad java/src/ev4)
 ```
 
 ### Mapa UT ↔ Java (paridad)
@@ -68,8 +69,9 @@ En `ev3/ut6_pooavanzadaestructuras/u01herenciapolimorfismo/practicas/` (misma ru
 | Gestor de tareas básico | `ev2/ut4_colecciones/u01listas/practicas/sevillaiesvelazquezgestortareasbasico/` |
 | Ejercicio ampliación Python | `ev3/ut6_pooavanzadaestructuras/u01herenciapolimorfismo/practicas/sevillaiesvelazquezejercicioampliacionpython/` |
 | Examen Elche UMH (Ing. Mecánica) | `ev2/ut5_pooexcepcionesio/u04examenes/practicas/elcheumhingenieriamecanica/` |
+| Simulacros EV4 (banco E01–E11) | `ev4/` (paridad `java/src/ev4/`) |
 
-Origen Sevilla: `python/sevilla/documentos/` (copia de referencia). Origen Elche: `python/src/ordenaryborrar/` (T5-P2, T5-P3, examen).
+Origen Sevilla: `python/sevilla/documentos/` (copia de referencia). Origen Elche: `python/src/ordenaryborrar/` (T5-P2, T5-P3, examen). Simulacros: adaptados desde Java `ev4`.
 
 ## Módulos BOE 566/2024 → UT
 
